@@ -33,10 +33,10 @@ Once the manager is installed, future releases are discovered through `update-ma
 
 ## Current release
 
-- Distribution: **v1.0.10**
+- Distribution: **v1.0.11**
 - Custom Vencord Manager: **v0.1.8**
-- Vencord base: **1.15.19** (`d086992f`)
-- OrionQuests: **v4.11.5** (`b27f080`; latest upstream commit)
+- Vencord base: **1.15.23** (`39263b01`)
+- OrionQuests: **v4.12.0** (`264351f`; latest upstream commit)
 - Runtime custom-plugin loader: included
 - NitroSniper: included
 
